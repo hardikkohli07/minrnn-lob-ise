@@ -1,0 +1,11 @@
+__pycache__/
+isim/work/
+isim_sim
+isim_sim.exe
+isim.log
+isim.wdb
+fuse.log
+fuse.xmsgs
+fuseRelaunch.cmd
+work/
+_isim/

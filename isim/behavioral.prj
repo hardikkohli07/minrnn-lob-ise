@@ -1,0 +1,2 @@
+verilog work "isim/minrnn_model.v"
+verilog work "isim/tb_minrnn.v"
