@@ -1,5 +1,7 @@
 # minGRU-F3 for Xilinx ISE
 
+> **Recommended model for implementation: [`d32_h50/`](d32_h50/README.md)** — the same minGRU-F3 block at width 32 (14,979 parameters, about 4x fewer weights and MACs) with the same accuracy as the 54k model at H50. The root package below (width 64, H10) stays as the original verified reference; both share the input vectors, formats and testbench flow.
+
 Run the trained FI-2010 minGRU-F3 model in Xilinx ISE 14.7 ISim. This package contains the full two-block fixed-point behavioral model, a self-checking Verilog testbench, and 31,937 input and output rows from held-out day 10. FPGA synthesis and board programming require a separate hardware implementation.
 
 ## Run on another laptop

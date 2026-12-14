@@ -1,0 +1,382 @@
+{
+  "checkpoint": {
+    "file": "R16_d32_s0.pt",
+    "sha256": "227237bad47a8cf0e6fb19fc6e31b1dfcfa2522ea88b890350b1707faded8e6d",
+    "epoch": 4,
+    "source": "minrnn-lob, branch r16-architecture, results/r16/checkpoints/"
+  },
+  "model": {
+    "n_features": 54,
+    "d_model": 32,
+    "expansion": 2,
+    "n_blocks": 2,
+    "mixer": "mingru",
+    "mixer_kw": {},
+    "embed": "linear",
+    "conv": "depthwise",
+    "conv_k": 4,
+    "conv_dilation": 1,
+    "conv_groups": 8,
+    "conv_ms_kernels": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "norm": "layernorm",
+    "norm_pos": "pre",
+    "residual": "plain",
+    "mlp_expansion": 0,
+    "mlp_act": "gelu",
+    "dropout": 0.1,
+    "readout": "last",
+    "readout_lags": [
+      0,
+      1,
+      3,
+      7,
+      15,
+      31,
+      63
+    ],
+    "head": "linear",
+    "parallel_branch": null,
+    "local_attention": 0,
+    "gate_init": "default",
+    "chrono_tmax": 100,
+    "n_classes": 3,
+    "horizon": 50,
+    "window": 100,
+    "labels": "strict-forward",
+    "parameters": 14979
+  },
+  "hidden_size": 64,
+  "classes": [
+    "up",
+    "stationary",
+    "down"
+  ],
+  "feature_order": [
+    "log_ask_offset_l1",
+    "log_ask_offset_l2",
+    "log_ask_offset_l3",
+    "log_ask_offset_l4",
+    "log_ask_offset_l5",
+    "log_ask_offset_l6",
+    "log_ask_offset_l7",
+    "log_ask_offset_l8",
+    "log_ask_offset_l9",
+    "log_ask_offset_l10",
+    "log_bid_offset_l1",
+    "log_bid_offset_l2",
+    "log_bid_offset_l3",
+    "log_bid_offset_l4",
+    "log_bid_offset_l5",
+    "log_bid_offset_l6",
+    "log_bid_offset_l7",
+    "log_bid_offset_l8",
+    "log_bid_offset_l9",
+    "log_bid_offset_l10",
+    "log_ask_volume_l1",
+    "log_ask_volume_l2",
+    "log_ask_volume_l3",
+    "log_ask_volume_l4",
+    "log_ask_volume_l5",
+    "log_ask_volume_l6",
+    "log_ask_volume_l7",
+    "log_ask_volume_l8",
+    "log_ask_volume_l9",
+    "log_ask_volume_l10",
+    "log_bid_volume_l1",
+    "log_bid_volume_l2",
+    "log_bid_volume_l3",
+    "log_bid_volume_l4",
+    "log_bid_volume_l5",
+    "log_bid_volume_l6",
+    "log_bid_volume_l7",
+    "log_bid_volume_l8",
+    "log_bid_volume_l9",
+    "log_bid_volume_l10",
+    "signed_log_return_1",
+    "signed_log_return_5",
+    "signed_log_return_10",
+    "log_spread",
+    "imbalance_l1",
+    "imbalance_l3",
+    "imbalance_l5",
+    "imbalance_l10",
+    "signed_log_microprice_deviation",
+    "signed_log_ofi_l1",
+    "signed_log_ofi_l1_to_l5",
+    "change_log_bid_depth_l5",
+    "change_log_ask_depth_l5",
+    "log_rolling_volatility_20"
+  ],
+  "normalisation": {
+    "folded_into": "weights_embed.mem",
+    "mean": [
+      2.136329412460327,
+      2.7024388313293457,
+      3.0425608158111572,
+      3.2876572608947754,
+      3.484266519546509,
+      3.658446788787842,
+      3.820922374725342,
+      3.969413995742798,
+      4.110263347625732,
+      4.244837284088135,
+      2.136329412460327,
+      2.7005934715270996,
+      3.0416460037231445,
+      3.287710428237915,
+      3.4842426776885986,
+      3.6566619873046875,
+      3.8150479793548584,
+      3.96124267578125,
+      4.097650051116943,
+      4.2235636711120605,
+      6.364566326141357,
+      6.634693145751953,
+      6.930304050445557,
+      7.101606369018555,
+      7.089632987976074,
+      6.892809867858887,
+      6.792840957641602,
+      6.737996578216553,
+      6.762716293334961,
+      6.770089149475098,
+      6.352608680725098,
+      6.626481533050537,
+      6.944603443145752,
+      7.104625701904297,
+      7.096331596374512,
+      6.914475917816162,
+      6.80104398727417,
+      6.733022689819336,
+      6.702330112457275,
+      6.721978187561035,
+      -0.0014692071126773953,
+      -0.001583369798026979,
+      -0.0025458785239607096,
+      2.761427164077759,
+      0.00020361971110105515,
+      -0.003747896756976843,
+      -0.0018845893209800124,
+      -0.009026643820106983,
+      0.018460331484675407,
+      -0.021809792146086693,
+      -0.027669675648212433,
+      5.277709647089068e-07,
+      7.962338713696226e-06,
+      0.9364159107208252
+    ],
+    "standard_deviation": [
+      0.4514234960079193,
+      0.3211386799812317,
+      0.29189303517341614,
+      0.29016825556755066,
+      0.29982462525367737,
+      0.3130955696105957,
+      0.32700255513191223,
+      0.3375717103481293,
+      0.34251612424850464,
+      0.3460121154785156,
+      0.4514234960079193,
+      0.32183268666267395,
+      0.2882738709449768,
+      0.28334352374076843,
+      0.29019439220428467,
+      0.29991862177848816,
+      0.3107323944568634,
+      0.31626805663108826,
+      0.31779471039772034,
+      0.31655463576316833,
+      1.2467409372329712,
+      1.2412102222442627,
+      1.3660622835159302,
+      1.3354477882385254,
+      1.2565187215805054,
+      1.2046505212783813,
+      1.2246145009994507,
+      1.261643409729004,
+      1.342004656791687,
+      1.4122499227523804,
+      1.3097965717315674,
+      1.2539759874343872,
+      1.409582495689392,
+      1.387265920639038,
+      1.319365382194519,
+      1.2973153591156006,
+      1.289656162261963,
+      1.308178186416626,
+      1.3868441581726074,
+      1.450877070426941,
+      0.7406725883483887,
+      1.2914443016052246,
+      1.6037728786468506,
+      0.48543474078178406,
+      0.5310350656509399,
+      0.34839409589767456,
+      0.26376041769981384,
+      0.21863755583763123,
+      1.4827792644500732,
+      4.466154098510742,
+      6.793424606323242,
+      0.17691925168037415,
+      0.1848146617412567,
+      0.4428815543651581
+    ],
+    "input_z_scored": false
+  },
+  "offsets": {
+    "delta": [
+      -0.024999999999999994,
+      0.0,
+      -0.024999999999999994
+    ],
+    "folded_into": "weights_out.mem head bias",
+    "selection": "Mean of the two stock-fold offset fits on validation day 7",
+    "validation_stock_fold_up_down": [
+      [
+        -0.15,
+        -0.25
+      ],
+      [
+        0.1,
+        0.2
+      ]
+    ]
+  },
+  "formats": {
+    "input_binary": "little-endian signed int32, row-major, no header",
+    "memory": "32-bit two's complement hex, one word per line",
+    "feature_weight_state_logit_fraction_bits": 16,
+    "word_bits": 32,
+    "accumulator_bits": 64,
+    "quantisation_rounding": "nearest, ties to even",
+    "mac_rescaling": "arithmetic right shift",
+    "layernorm_variance_epsilon_in_squared_integer_units": 42950,
+    "layernorm_division": "truncate toward zero",
+    "sigmoid_entries": 1024,
+    "sigmoid_index": "clip((x >>> 10) + 512, 0, 1023)",
+    "layernorm_mean_and_variance_shift": 5
+  },
+  "weights": {
+    "weights_embed.mem": {
+      "weights_shape": [
+        32,
+        54
+      ],
+      "bias_shape": [
+        32
+      ]
+    },
+    "weights_wz.mem": {
+      "weights_shape": [
+        2,
+        64,
+        32
+      ],
+      "bias_shape": [
+        2,
+        64
+      ]
+    },
+    "weights_wh.mem": {
+      "weights_shape": [
+        2,
+        64,
+        32
+      ],
+      "bias_shape": [
+        2,
+        64
+      ]
+    },
+    "weights_down.mem": {
+      "weights_shape": [
+        2,
+        32,
+        64
+      ],
+      "bias_shape": [
+        2,
+        32
+      ]
+    },
+    "weights_conv.mem": {
+      "weights_shape": [
+        2,
+        32,
+        4
+      ],
+      "bias_shape": [
+        2,
+        32
+      ]
+    },
+    "weights_norm.mem": {
+      "weights_shape": [
+        3,
+        32
+      ],
+      "bias_shape": [
+        3,
+        32
+      ]
+    },
+    "weights_out.mem": {
+      "weights_shape": [
+        3,
+        32
+      ],
+      "bias_shape": [
+        3
+      ]
+    }
+  },
+  "memory_order": "Flatten all weights row-major, then all biases row-major",
+  "golden": {
+    "logits": "adjusted signed integer logits, divide by 65536",
+    "class": "zero-based argmax; ties go to the lowest index",
+    "window": "Last 100 rows of the stock segment, shorter at segment start"
+  },
+  "test_day": {
+    "day": 10,
+    "dataset": "FI-2010",
+    "source_file": "Test_Dst_NoAuction_DecPre_CF_9.npy",
+    "rows": 31937,
+    "segments": [
+      {
+        "stock": 0,
+        "start": 0,
+        "end": 1888,
+        "exact_stock": false
+      },
+      {
+        "stock": 1,
+        "start": 1888,
+        "end": 7016,
+        "exact_stock": false
+      },
+      {
+        "stock": 2,
+        "start": 7016,
+        "end": 12738,
+        "exact_stock": false
+      },
+      {
+        "stock": 3,
+        "start": 12738,
+        "end": 18559,
+        "exact_stock": false
+      },
+      {
+        "stock": 4,
+        "start": 18559,
+        "end": 31937,
+        "exact_stock": false
+      }
+    ]
+  }
+}
